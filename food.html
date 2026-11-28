@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>부산 광안리 가이드 | 맛집</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Noto Sans KR"', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'sans-serif'],
+          },
+          keyframes: {
+            fadeInUp: {
+              '0%': { opacity: '0', transform: 'translateY(16px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            },
+          },
+          animation: {
+            'fade-in-up': 'fadeInUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      .animate-fade-in-up {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-blue-100 selection:text-blue-900 min-h-screen flex flex-col">
+  <!-- Material Top App Bar -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3 sm:py-0 sm:h-16 flex flex-col sm:flex-row items-center justify-between gap-2.5 sm:gap-4">
+      <a href="index.html" class="text-lg font-bold tracking-tight text-blue-600 hover:text-blue-700 transition-colors">
+        부산 광안리 가이드
+      </a>
+      <nav aria-label="주요 메뉴" class="w-full sm:w-auto">
+        <ul class="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2">
+          <li>
+            <a href="index.html" class="inline-block px-3.5 py-1.5 rounded-full text-sm font-medium text-slate-600 hover:bg-blue-50 hover:text-blue-600 transition-colors">
+              홈
+            </a>
+          </li>
+          <li>
+            <a href="food.html" class="inline-block px-3.5 py-1.5 rounded-full text-sm font-medium bg-blue-600 text-white shadow-sm transition-all">
+              맛집
+            </a>
+          </li>
+          <li>
+            <a href="places.html" class="inline-block px-3.5 py-1.5 rounded-full text-sm font-medium text-slate-600 hover:bg-blue-50 hover:text-blue-600 transition-colors">
+              명소
+            </a>
+          </li>
+          <li>
+            <a href="course.html" class="inline-block px-3.5 py-1.5 rounded-full text-sm font-medium text-slate-600 hover:bg-blue-50 hover:text-blue-600 transition-colors">
+              코스
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 w-full max-w-5xl mx-auto px-4 sm:px-6 pt-8 pb-16 sm:pt-12 sm:pb-20">
+    <!-- Intro Section -->
+    <section class="text-center mb-8 sm:mb-10 opacity-0 animate-fade-in-up">
+      <span class="inline-block px-3.5 py-1 rounded-full bg-blue-50 text-blue-700 text-xs sm:text-sm font-semibold tracking-tight mb-3 border border-blue-100">
+        광안리 현지 추천 미식
+      </span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 mb-3 break-keep">
+        부산 광안리 맛집
+      </h1>
+      <p class="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed break-keep">
+        광안리 해변과 민락동 일대에서 꾸준히 사랑받는 실제 맛집 3곳을 소개합니다.
+      </p>
+    </section>
+
+    <!-- Food Cards Grid -->
+    <section class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5 opacity-0 animate-fade-in-up" style="animation-delay: 140ms;" aria-label="광안리 맛집 목록">
+      <article class="group bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-lg hover:-translate-y-1 hover:border-blue-200 transition-all duration-300 flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-blue-50 text-2xl flex items-center justify-center mb-4 group-hover:bg-blue-100 transition-colors" aria-hidden="true">
+            🍛
+          </div>
+          <h2 class="text-lg sm:text-xl font-bold text-slate-900 mb-2.5 tracking-tight break-keep">
+            톤쇼우 (광안점)
+          </h2>
+          <p class="inline-block px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 text-xs sm:text-sm font-semibold mb-3 break-keep">
+            대표 메뉴: 특경로스카츠, 로스카츠, 히레카츠
+          </p>
+          <div class="mb-3.5">
+            <figure class="overflow-hidden rounded-xl border border-slate-100 bg-slate-50">
+              <img src="images/tonshou-rosu.jpg" alt="톤쇼우 특경로스카츠 및 로스카츠" class="w-full h-28 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" />
+            </figure>
+          </div>
+          <p class="text-sm text-slate-600 leading-relaxed mb-3 break-keep">
+            육즙이 가득하고 바삭한 식감으로 손꼽히는 광안리 대표 돈카츠 맛집입니다.
+          </p>
+          <blockquote class="rounded-xl bg-blue-50/70 border border-blue-100 px-3.5 py-2.5 mb-5 text-xs sm:text-sm text-slate-700 leading-relaxed break-keep">
+            “은은한 숯불 향과 풍부한 육즙이 어우러져 입에 넣자마자 살살 녹는 식감입니다. 말돈소금만 살짝 찍어 먹어도 고소한 풍미가 살아납니다.”
+          </blockquote>
+        </div>
+        <div class="pt-3.5 border-t border-slate-100 text-xs sm:text-sm text-slate-500">
+          출처: busan.net · 실제 방문 리뷰 요약
+        </div>
+      </article>
+
+      <article class="group bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-lg hover:-translate-y-1 hover:border-blue-200 transition-all duration-300 flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-blue-50 text-2xl flex items-center justify-center mb-4 group-hover:bg-blue-100 transition-colors" aria-hidden="true">
+            🍲
+          </div>
+          <h2 class="text-lg sm:text-xl font-bold text-slate-900 mb-2.5 tracking-tight break-keep">
+            수변최고돼지국밥 (민락본점)
+          </h2>
+          <p class="inline-block px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 text-xs sm:text-sm font-semibold mb-3 break-keep">
+            대표 메뉴: 돼지국밥, 수육백반, 항정국밥
+          </p>
+          <div class="grid grid-cols-2 gap-2 mb-3.5">
+            <figure class="overflow-hidden rounded-xl border border-slate-100 bg-slate-50">
+              <img src="images/subyeon-gukbap.jpg" alt="수변최고돼지국밥 돼지국밥" class="w-full h-28 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" />
+            </figure>
+            <figure class="overflow-hidden rounded-xl border border-slate-100 bg-slate-50">
+              <img src="images/subyeon-suyuk.jpg" alt="수변최고돼지국밥 수육백반" class="w-full h-28 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" />
+            </figure>
+          </div>
+          <p class="text-sm text-slate-600 leading-relaxed mb-3 break-keep">
+            잡내 없이 진하고 깔끔한 국물을 24시간 즐길 수 있는 현지 인기 국밥집입니다.
+          </p>
+          <blockquote class="rounded-xl bg-blue-50/70 border border-blue-100 px-3.5 py-2.5 mb-5 text-xs sm:text-sm text-slate-700 leading-relaxed break-keep">
+            “국물이 잡내 없이 진하고 묵직하면서도 깔끔하며, 고기 양이 아낌없이 푸짐합니다. 깍두기와 겉절이까지 국밥과 완벽하게 어울립니다.”
+          </blockquote>
+        </div>
+        <div class="pt-3.5 border-t border-slate-100 text-xs sm:text-sm text-slate-500">
+          출처: tistory.com · 실제 방문 리뷰 요약
+        </div>
+      </article>
+
+      <article class="group bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-lg hover:-translate-y-1 hover:border-blue-200 transition-all duration-300 flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-blue-50 text-2xl flex items-center justify-center mb-4 group-hover:bg-blue-100 transition-colors" aria-hidden="true">
+            🍱
+          </div>
+          <h2 class="text-lg sm:text-xl font-bold text-slate-900 mb-2.5 tracking-tight break-keep">
+            동경밥상
+          </h2>
+          <p class="inline-block px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 text-xs sm:text-sm font-semibold mb-3 break-keep">
+            대표 메뉴: 우나쥬(민물장어 덮밥), 히츠마부시
+          </p>
+          <div class="grid grid-cols-2 gap-2 mb-3.5">
+            <figure class="overflow-hidden rounded-xl border border-slate-100 bg-slate-50">
+              <img src="images/donggyeong-unaju.jpg" alt="동경밥상 우나쥬" class="w-full h-28 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" />
+            </figure>
+            <figure class="overflow-hidden rounded-xl border border-slate-100 bg-slate-50">
+              <img src="images/donggyeong-hitsumabushi.jpg" alt="동경밥상 히츠마부시" class="w-full h-28 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" />
+            </figure>
+          </div>
+          <p class="text-sm text-slate-600 leading-relaxed mb-3 break-keep">
+            미쉐린 가이드에 선정된 정통 일본식 장어덮밥 전문점입니다.
+          </p>
+          <blockquote class="rounded-xl bg-blue-50/70 border border-blue-100 px-3.5 py-2.5 mb-5 text-xs sm:text-sm text-slate-700 leading-relaxed break-keep">
+            “입안에서 사르르 녹는 부드러운 장어와 은은한 단짠 소스가 일품이고, 오차즈케부터 디저트 우유 푸딩까지 상차림이 매우 정갈합니다.”
+          </blockquote>
+        </div>
+        <div class="pt-3.5 border-t border-slate-100 text-xs sm:text-sm text-slate-500">
+          출처: tistory.com · 실제 방문 리뷰 요약
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="text-center py-6 px-4 text-slate-500 text-xs sm:text-sm border-t border-slate-200 bg-white/60 break-keep">
+    부산 광안리 여행 가이드 · 처음 방문하는 분들을 위한 안내 페이지
+  </footer>
+</body>
+</html>

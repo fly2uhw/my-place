@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>부산 광안리 가이드 | 홈</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Noto Sans KR"', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'sans-serif'],
+          },
+          keyframes: {
+            fadeInUp: {
+              '0%': { opacity: '0', transform: 'translateY(16px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            },
+          },
+          animation: {
+            'fade-in-up': 'fadeInUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      .animate-fade-in-up {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-blue-100 selection:text-blue-900 min-h-screen flex flex-col">
+  <!-- Material Top App Bar -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3 sm:py-0 sm:h-16 flex flex-col sm:flex-row items-center justify-between gap-2.5 sm:gap-4">
+      <a href="index.html" class="text-lg font-bold tracking-tight text-blue-600 hover:text-blue-700 transition-colors">
+        부산 광안리 가이드
+      </a>
+      <nav aria-label="주요 메뉴" class="w-full sm:w-auto">
+        <ul class="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2">
+          <li>
+            <a href="index.html" class="inline-block px-3.5 py-1.5 rounded-full text-sm font-medium bg-blue-600 text-white shadow-sm transition-all">
+              홈
+            </a>
+          </li>
+          <li>
+            <a href="food.html" class="inline-block px-3.5 py-1.5 rounded-full text-sm font-medium text-slate-600 hover:bg-blue-50 hover:text-blue-600 transition-colors">
+              맛집
+            </a>
+          </li>
+          <li>
+            <a href="places.html" class="inline-block px-3.5 py-1.5 rounded-full text-sm font-medium text-slate-600 hover:bg-blue-50 hover:text-blue-600 transition-colors">
+              명소
+            </a>
+          </li>
+          <li>
+            <a href="course.html" class="inline-block px-3.5 py-1.5 rounded-full text-sm font-medium text-slate-600 hover:bg-blue-50 hover:text-blue-600 transition-colors">
+              코스
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 w-full max-w-5xl mx-auto px-4 sm:px-6 pt-8 pb-16 sm:pt-12 sm:pb-20">
+    <!-- Intro Section -->
+    <section class="text-center mb-8 sm:mb-10 opacity-0 animate-fade-in-up">
+      <span class="inline-block px-3.5 py-1 rounded-full bg-blue-50 text-blue-700 text-xs sm:text-sm font-semibold tracking-tight mb-3 border border-blue-100">
+        처음 방문하는 여행자를 위한 안내서
+      </span>
+      <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-slate-900 mb-3 break-keep">
+        부산 광안리
+      </h1>
+      <p class="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed break-keep">
+        탁 트인 백사장과 반짝이는 광안대교 야경, 감성 카페와 해산물 맛집이 어우러진 부산의 대표 해변 동네
+      </p>
+    </section>
+
+    <!-- Hero Card (Material Elevated Surface) -->
+    <section
+      aria-label="광안리 대표 이미지 영역"
+      class="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300 mb-10 sm:mb-12 bg-gradient-to-br from-[#0b2545] via-[#1d4e89] to-[#4ea8de] aspect-[4/3] sm:aspect-[16/7] min-h-[220px] flex items-end opacity-0 animate-fade-in-up"
+      style="animation-delay: 120ms;"
+    >
+      <svg viewBox="0 0 1200 525" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="광안대교와 광안리 해변 일러스트" class="absolute inset-0 w-full h-full object-cover">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#0b2545" />
+            <stop offset="55%" stop-color="#1d4e89" />
+            <stop offset="100%" stop-color="#56cfe1" />
+          </linearGradient>
+          <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#1b6ca8" />
+            <stop offset="100%" stop-color="#0a2e5c" />
+          </linearGradient>
+        </defs>
+        <rect width="1200" height="340" fill="url(#sky)" />
+        <circle cx="960" cy="110" r="44" fill="#ffd166" opacity="0.9" />
+        <rect y="340" width="1200" height="185" fill="url(#sea)" />
+        <!-- 광안대교 실루엣 -->
+        <path d="M0 320 L1200 320" stroke="#e0f2fe" stroke-width="5" />
+        <path d="M280 320 L280 185 M600 320 L600 165 M920 320 L920 185" stroke="#e0f2fe" stroke-width="8" />
+        <path d="M120 320 Q280 190 440 320 Q600 170 760 320 Q920 190 1080 320" fill="none" stroke="#bae6fd" stroke-width="4" />
+        <!-- 물결 -->
+        <path d="M90 390 Q170 378 250 390 T410 390 M680 430 Q770 418 860 430 T1040 430" fill="none" stroke="#7dd3fc" stroke-width="3" opacity="0.55" />
+      </svg>
+      <div class="relative z-10 w-full px-5 py-5 sm:px-7 sm:py-6 bg-gradient-to-t from-slate-950/80 via-slate-950/40 to-transparent text-white">
+        <strong class="block text-base sm:text-lg font-bold mb-1 break-keep">광안리 해수욕장 &amp; 광안대교</strong>
+        <span class="block text-xs sm:text-sm text-slate-100/90 leading-snug break-keep">
+          낮에는 에메랄드빛 바다를, 밤에는 화려한 다이아몬드 브리지 야경을 만날 수 있어요.
+        </span>
+      </div>
+    </section>
+
+    <!-- Guide Cards Grid -->
+    <section aria-labelledby="guide-cards-title" class="opacity-0 animate-fade-in-up" style="animation-delay: 240ms;">
+      <h2 id="guide-cards-title" class="text-xl sm:text-2xl font-bold tracking-tight text-slate-900 mb-4 sm:mb-5">
+        광안리 둘러보기
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
+        <a href="food.html" class="group bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-lg hover:-translate-y-1 hover:border-blue-200 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-blue-50 text-2xl flex items-center justify-center mb-4 group-hover:bg-blue-100 transition-colors" aria-hidden="true">
+              🍽️
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">광안리 맛집</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5 break-keep">
+              바다를 보며 즐기는 회센터, 돼지국밥, 오션뷰 브런치 카페까지 현지 추천 먹거리를 모았어요.
+            </p>
+          </div>
+          <span class="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 group-hover:text-blue-700">
+            맛집 보러가기
+            <span class="transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">→</span>
+          </span>
+        </a>
+
+        <a href="places.html" class="group bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-lg hover:-translate-y-1 hover:border-blue-200 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-blue-50 text-2xl flex items-center justify-center mb-4 group-hover:bg-blue-100 transition-colors" aria-hidden="true">
+              📍
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">가볼 만한 명소</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5 break-keep">
+              광안리 해수욕장, 민락수변공원, 광안대교 야경 스팟 등 꼭 들러야 할 포인트를 소개해요.
+            </p>
+          </div>
+          <span class="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 group-hover:text-blue-700">
+            명소 보러가기
+            <span class="transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">→</span>
+          </span>
+        </a>
+
+        <a href="course.html" class="group bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-lg hover:-translate-y-1 hover:border-blue-200 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-blue-50 text-2xl flex items-center justify-center mb-4 group-hover:bg-blue-100 transition-colors" aria-hidden="true">
+              🗓️
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">추천 하루 코스</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5 break-keep">
+              처음 와도 헤매지 않도록 오전 산책부터 점심, 카페, 야경까지 알찬 하루 동선을 정리했어요.
+            </p>
+          </div>
+          <span class="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 group-hover:text-blue-700">
+            하루 코스 보기
+            <span class="transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">→</span>
+          </span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="text-center py-6 px-4 text-slate-500 text-xs sm:text-sm border-t border-slate-200 bg-white/60 break-keep">
+    부산 광안리 여행 가이드 · 처음 방문하는 분들을 위한 안내 페이지
+  </footer>
+</body>
+</html>
